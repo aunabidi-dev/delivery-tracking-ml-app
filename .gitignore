@@ -1,0 +1,15 @@
+# Model artifacts (regenerate by running python train.py)
+artifacts/
+*.joblib
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local secrets & OS clutter
+.env
+.DS_Store
+Thumbs.db
+*.zip
